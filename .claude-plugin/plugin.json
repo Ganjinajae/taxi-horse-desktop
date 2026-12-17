@@ -1,0 +1,8 @@
+{
+  "name": "taxi-horse-desktop",
+  "version": "0.1.0",
+  "description": "A taxi-meter horse gallops while Claude works, in the desktop app and the terminal (based on felix980131/taxi-horse, MIT)",
+  "author": { "name": "Ganjinajae" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

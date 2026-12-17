@@ -1,0 +1,5 @@
+{
+  "name": "taxi-horse-desktop",
+  "owner": { "name": "Ganjinajae" },
+  "plugins": [{ "name": "taxi-horse-desktop", "source": "./" }]
+}
